@@ -64,6 +64,11 @@ Normal text may be added.
 
 ---
 
+<!--config
+theme=eco
+name=about-me
+-->
+
 ![](./assets/me.jpg)
 
 ---
